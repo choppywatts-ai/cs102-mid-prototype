@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14392b">
+  <title>Start a return · Northline Outfitters</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <div class="app">
+    <div class="ribbon"><b>Prototype</b>CS102 mid · static screens, not the live app</div>
+    <header class="header">
+      <div class="logo" aria-hidden="true">N</div>
+      <a class="header-text" href="index.html">
+        <small>Returns desk</small>
+        <strong>Northline Outfitters</strong>
+      </a>
+      <span class="header-tag">Shopper</span>
+    </header>
+    <main class="content">
+      <ol class="stepper" aria-label="Progress"><li class="now" aria-current="step">Find order</li><li class="">Choose items</li><li class="">Done</li></ol>
+      <div>
+        <h1 class="title">Start a return</h1>
+        <p class="lede">Enter the order number and the phone number on the order. No account needed.</p>
+      </div>
+
+      <form class="card stack" action="items.html" method="get">
+        <label class="field">
+          <span>Order number</span>
+          <input class="input" type="text" name="order" value="NL-1004" autocomplete="off" autocapitalize="characters" inputmode="text">
+          <small>It starts with NL- and is in your confirmation email.</small>
+        </label>
+        <label class="field">
+          <span>Phone number on the order</span>
+          <input class="input" type="tel" name="phone" value="9000000004" autocomplete="tel" inputmode="tel">
+        </label>
+        <button class="btn" type="submit">Look up order</button>
+        <p class="muted">Prototype note: this always opens sample order NL-1004, which has one item we can take back and one we can’t.</p>
+      </form>
+
+      <div class="chips" aria-label="Return rules">
+        <span class="chip chip-plain">7 days from delivery</span>
+        <span class="chip chip-plain">Refund or exchange</span>
+        <span class="chip chip-plain">Every “no” explained</span>
+      </div>
+
+      <section class="card">
+        <div class="rows">
+          <a class="row" href="not-found.html">
+            <span class="row-ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0A2.7 2.7 0 0 0 20 9"/><path d="M5.5 12.5V20h13v-7.5"/></svg></span>
+            <span class="row-text"><strong>Bought from another shop?</strong><span>See what happens with an unknown order</span></span>
+            <svg class="ico ico-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </a>
+          <a class="row" href="track.html">
+            <span class="row-ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8a2 2 0 0 0 0 4v0a2 2 0 0 1 0 4v1.5A1.5 1.5 0 0 0 5.5 19h13a1.5 1.5 0 0 0 1.5-1.5V16a2 2 0 0 1 0-4 2 2 0 0 0 0-4V6.5A1.5 1.5 0 0 0 18.5 5h-13A1.5 1.5 0 0 0 4 6.5Z"/><path d="M14 5v14" stroke-dasharray="2 3"/></svg></span>
+            <span class="row-text"><strong>I already have a return id</strong><span>Check the status of a return</span></span>
+            <svg class="ico ico-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

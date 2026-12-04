@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14392b">
+  <title>Return opened · Northline Outfitters</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <div class="app">
+    <div class="ribbon"><b>Prototype</b>CS102 mid · static screens, not the live app</div>
+    <header class="header">
+      <div class="logo" aria-hidden="true">N</div>
+      <a class="header-text" href="index.html">
+        <small>Returns desk</small>
+        <strong>Northline Outfitters</strong>
+      </a>
+      <span class="header-tag">Return opened</span>
+    </header>
+    <main class="content">
+      <ol class="stepper" aria-label="Progress"><li class="done">Find order</li><li class="done">Choose items</li><li class="done" aria-current="step">Done</li></ol>
+      <div class="hero">
+        <div class="hero-badge ok"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h1 class="title">Your return is in</h1>
+        <p class="lede">Keep this id. You’ll need it to check the status or if the shop has a question.</p>
+      </div>
+
+      <section class="card ticket">
+        <p class="eyebrow">Return id</p>
+        <p class="rid">RT-NL-0008</p>
+        <span class="chip chip-warn">Requested</span>
+        <hr>
+        <dl>
+          <div class="kv"><dt>Item</dt><dd>Trail Shell Jacket</dd></div>
+          <div class="kv"><dt>You chose</dt><dd>Refund</dd></div>
+          <div class="kv"><dt>Reason</dt><dd>Too small or it doesn’t fit</dd></div>
+        </dl>
+      </section>
+
+      <section class="card stack">
+        <h2 class="section-title">What happens next</h2>
+        <ol class="steps">
+          <li><div><strong>The shop reviews it</strong><span>They approve it, or reject it with a reason you can read.</span></div></li>
+          <li><div><strong>Pickup and check</strong><span>The parcel is collected and received back.</span></div></li>
+          <li><div><strong>You get your refund</strong><span>The status changes to refunded.</span></div></li>
+        </ol>
+      </section>
+
+      <div class="actions">
+        <a class="btn" href="track.html">Check this return</a>
+        <a class="btn btn-secondary" href="index.html">Start another return</a>
+      </div>
+      <p class="footnote">In the live app this id is issued by the server. This one is a sample.</p>
+    </main>
+  </div>
+</body>
+</html>

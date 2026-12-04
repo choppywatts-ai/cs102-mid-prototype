@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14392b">
+  <title>Choose items · Northline Outfitters</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <div class="app">
+    <div class="ribbon"><b>Prototype</b>CS102 mid · static screens, not the live app</div>
+    <header class="header">
+      <div class="logo" aria-hidden="true">N</div>
+      <a class="header-text" href="index.html">
+        <small>Returns desk</small>
+        <strong>Northline Outfitters</strong>
+      </a>
+      <span class="header-tag">Shopper</span>
+    </header>
+    <main class="content">
+      <ol class="stepper" aria-label="Progress"><li class="done">Find order</li><li class="now" aria-current="step">Choose items</li><li class="">Done</li></ol>
+      <div class="summary">
+        <div>
+          <p class="eyebrow">Order</p>
+          <h1 class="title" style="font-size:var(--t-22)">NL-1004</h1>
+          <p class="muted">Delivered 1 day ago</p>
+        </div>
+        <span class="chip chip-ok">6 days left to return</span>
+      </div>
+
+      <form class="stack-lg" action="confirmation.html" method="get">
+        <section class="stack" aria-labelledby="h-items">
+          <h2 class="section-title" id="h-items">What are you sending back?</h2>
+          <div class="items">
+            <label class="item-card">
+              <input type="checkbox" name="item" value="jacket" checked>
+              <span class="item-body">
+                <span class="thumb"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.5a2.2 2.2 0 1 0-2.2-2.2"/><path d="M12 7.5v1.6l8.4 5.6a1.6 1.6 0 0 1-.9 2.9H4.5a1.6 1.6 0 0 1-.9-2.9L12 9.1"/></svg></span>
+                <span class="item-text">
+                  <strong>Trail Shell Jacket</strong>
+                  <span class="meta">Jackets · ₹8,900</span>
+                  <span class="chip chip-ok">Can be returned</span>
+                </span>
+                <span class="check"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+              </span>
+            </label>
+
+            <div class="item-card is-blocked" aria-disabled="true">
+              <div class="item-body">
+                <span class="thumb"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.5a2.2 2.2 0 1 0-2.2-2.2"/><path d="M12 7.5v1.6l8.4 5.6a1.6 1.6 0 0 1-.9 2.9H4.5a1.6 1.6 0 0 1-.9-2.9L12 9.1"/></svg></span>
+                <span class="item-text">
+                  <strong>Base Layer Brief</strong>
+                  <span class="meta">Underwear · ₹900</span>
+                  <span class="chip chip-bad">Not returnable</span>
+                </span>
+                <span class="check"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.2"/><path d="M8 11V8.2a4 4 0 0 1 8 0V11"/></svg></span>
+                <p class="why"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5"/><path d="M12 16.5h.01"/></svg><span>We can’t take this back: underwear is not returnable.</span></p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="stack" aria-labelledby="h-res">
+          <h2 class="section-title" id="h-res">What would you like?</h2>
+          <div class="segmented" role="radiogroup" aria-labelledby="h-res">
+            <input type="radio" name="resolution" id="res-refund" value="refund" checked>
+            <label for="res-refund">Refund<small>Money back</small></label>
+            <input type="radio" name="resolution" id="res-exchange" value="exchange">
+            <label for="res-exchange">Exchange<small>Different size</small></label>
+          </div>
+        </section>
+
+        <section class="stack" aria-labelledby="h-why">
+          <h2 class="section-title" id="h-why">Why are you returning it?</h2>
+          <select class="select" name="reason" aria-labelledby="h-why">
+            <option value="size_or_fit" selected>Too small or it doesn’t fit</option>
+            <option value="damaged">Arrived damaged</option>
+            <option value="wrong_item">Wrong item arrived</option>
+            <option value="not_as_described">Not as described</option>
+            <option value="changed_mind">Changed my mind</option>
+          </select>
+        </section>
+
+        <div class="bar">
+          <div class="actions">
+            <button class="btn" type="submit">Open this return</button>
+            <a class="btn btn-text" href="index.html">Back</a>
+          </div>
+        </div>
+      </form>
+    </main>
+  </div>
+</body>
+</html>
