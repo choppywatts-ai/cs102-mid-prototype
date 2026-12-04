@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14392b">
+  <title>Check a return · Northline Outfitters</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <div class="app">
+    <div class="ribbon"><b>Prototype</b>CS102 mid · static screens, not the live app</div>
+    <header class="header">
+      <div class="logo" aria-hidden="true">N</div>
+      <a class="header-text" href="index.html">
+        <small>Returns desk</small>
+        <strong>Northline Outfitters</strong>
+      </a>
+      <span class="header-tag">Status</span>
+    </header>
+    <main class="content">
+      <a class="back" href="index.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Back</a>
+      <div>
+        <h1 class="title">Your returns</h1>
+        <p class="lede">The return you just opened, and an example the shop has already decided.</p>
+      </div>
+
+      <section class="card">
+        <div class="return-head"><span class="rid">RT-NL-0008</span><span class="chip chip-warn">Requested</span></div>
+        <p class="muted" style="margin-top:var(--s1)">Trail Shell Jacket · Refund</p>
+        <ol class="tracker"><li class="now">Requested</li><li class="">Approved</li><li class="">Picked up</li><li class="">Received</li><li class="">Refunded</li></ol>
+        <p class="callout callout-info" style="margin-top:var(--s4)"><strong>Waiting for the shop</strong>They haven’t reviewed this yet. Nothing for you to do.</p>
+      </section>
+
+      <section class="card">
+        <p class="eyebrow" style="margin-bottom:var(--s2)">Example of a decided return</p>
+        <div class="return-head"><span class="rid">RT-NL-0010</span><span class="chip chip-bad">Rejected</span></div>
+        <p class="muted" style="margin-top:var(--s1)">Trail Shell Jacket · Refund</p>
+        <ol class="tracker"><li class="done">Requested</li><li class="bad">Rejected</li></ol>
+        <p class="callout callout-bad" style="margin-top:var(--s4)"><strong>Message from the shop</strong>The photos show the jacket has been worn outside, so we can’t resell it.</p>
+      </section>
+
+      <p class="footnote">Refunded, exchanged and rejected are final. A rejection always includes a reason.</p>
+      <a class="btn btn-secondary" href="index.html">Back to start</a>
+    </main>
+  </div>
+</body>
+</html>
